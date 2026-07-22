@@ -1,0 +1,3 @@
+kubernetes/secret.yaml
+.env
+*.log
