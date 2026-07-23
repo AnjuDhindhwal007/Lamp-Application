@@ -142,7 +142,7 @@ echo "<html>";
 echo "<head>";
 echo "<META http-equiv='Content-Type' content='text/html; charset=UTF-8'>";
 echo "<title>Scalable Web Application</title>";
-echo "<script src='demo.js'></script>";
+echo "<script src='/lamp/demo.js'></script>";
 echo "</head>";
 echo "<body>";
 
@@ -215,7 +215,7 @@ if ($storage_option == "hd")
 	foreach ($images as $image)
 	{
 		$filename = $image["filename"];
-		$url = "uploads/".$filename;
+		$url = "/lamp/uploads/".$filename;
 		echo "<img src='$url' width=200px height=150px>&nbsp;&nbsp;";
 	}
 }
